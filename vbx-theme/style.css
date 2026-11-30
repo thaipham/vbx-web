@@ -1,0 +1,17 @@
+/*
+Theme Name: VBX Theme
+Theme URI: https://github.com/thaipham/vbx-web
+Author: VBX Technology
+Author URI: https://vbxtech.com.vn
+Description: Theme WordPress cho website CÔNG TY CỔ PHẦN VBX TECHNOLOGY. Layout tham khảo cấu trúc corporate an ninh công nghệ.
+Version: 2.0.0
+Requires at least: 6.0
+Tested up to: 6.7
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: vbx-theme
+Tags: custom-logo, custom-menu, featured-images, translation-ready, blog
+*/
+
+/* Base stylesheet kept minimal; main styles live in assets/css/main.css */

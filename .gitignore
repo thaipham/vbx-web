@@ -1,0 +1,4 @@
+.DS_Store
+.cursor/skills/deploy-vbx-cms/ftp.local.env
+*.pyc
+__pycache__/

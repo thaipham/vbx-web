@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>VBX — Dark Tech Hero Camera Preview</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="vbx-theme/assets/css/main.css" />
+  <style>
+    /* Preview shell mirrors WP chrome without PHP */
+    body { margin: 0; }
+    .preview-note {
+      position: fixed;
+      right: 1rem;
+      bottom: 1rem;
+      z-index: 200;
+      padding: 0.55rem 0.85rem;
+      border-radius: 8px;
+      background: rgba(8, 12, 26, 0.9);
+      border: 1px solid rgba(0, 184, 240, 0.28);
+      color: #94a3b8;
+      font: 600 0.72rem/1.4 "JetBrains Mono", monospace;
+      letter-spacing: 0.06em;
+      pointer-events: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="top-bar">
+    <div class="container">
+      <span>Hotline: +84 903251199</span>
+      <span>Email: managervbx@vbxtech.vn</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <div class="site-branding">
+        <a class="site-logo site-logo--dark site-logo--header site-logo--badge" href="#">
+          <span class="site-logo__badge">
+            <img class="site-logo__img" src="vbx-theme/assets/brand/logo-header-dark.png" alt="VBX" width="148" />
+          </span>
+        </a>
+      </div>
+      <nav class="main-navigation" aria-label="Menu chính">
+        <ul class="menu">
+          <li class="current-menu-item"><a href="#">Trang chủ</a></li>
+          <li><a href="#">Giới thiệu</a></li>
+          <li><a href="#">Sản phẩm</a></li>
+          <li><a href="#">Giải pháp</a></li>
+          <li><a href="#">Dự án</a></li>
+          <li><a href="#">Liên hệ</a></li>
+        </ul>
+      </nav>
+      <a class="header-cta btn btn--primary" href="#">Tư vấn</a>
+    </div>
+  </header>
+
+  <main class="site-main">
+    <section class="hero" aria-label="Giới thiệu VBX">
+      <div class="hero__atmosphere" aria-hidden="true">
+        <span class="hero__fold hero__fold--1"></span>
+        <span class="hero__fold hero__fold--2"></span>
+        <span class="hero__fold hero__fold--3"></span>
+        <span class="hero__grid"></span>
+        <span class="hero__bloom"></span>
+      </div>
+
+      <div class="hero__inner container">
+        <div class="hero__content">
+          <div class="hero__badge">
+            <span class="hero__badge-mark" aria-hidden="true">
+              <img src="vbx-theme/assets/brand/logo-mark.png" alt="" width="22" height="22" />
+            </span>
+            <span class="hero__badge-text mono">VBX // SECURITY &amp; INTELLIGENCE</span>
+            <span class="hero__badge-live" aria-hidden="true"></span>
+          </div>
+          <h1 class="hero__headline">An ninh, công nghệ cho dân dụng và doanh nghiệp</h1>
+          <p class="hero__title">
+            Tư vấn, tích hợp và đồng hành dài hạn — từ camera, kiểm soát ra vào đến nền tảng quản lý tập trung.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#">Liên hệ tư vấn</a>
+            <a class="btn btn--ghost" href="#">Xem dự án</a>
+          </div>
+        </div>
+
+        <div class="hero__stage" aria-hidden="true">
+          <span class="hero__stage-frame"></span>
+          <span class="hero__stage-corner hero__stage-corner--tl"></span>
+          <span class="hero__stage-corner hero__stage-corner--tr"></span>
+          <span class="hero__stage-corner hero__stage-corner--bl"></span>
+          <span class="hero__stage-corner hero__stage-corner--br"></span>
+          <span class="hero__stage-glow"></span>
+          <div id="vbx-hero-camera" class="hero__camera"></div>
+          <p class="hero__stage-label mono">OPTICAL // LIVE TRACK</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt">
+      <div class="container">
+        <header class="section__header">
+          <span class="section__eyebrow">Giải pháp</span>
+          <h2 class="section__title">Ba trụ cột tích hợp của VBX</h2>
+          <p class="section__lead">Mỗi hạng mục gắn với vận hành thực tế — không phải danh mục thiết bị rời rạc.</p>
+        </header>
+        <div class="solution-list">
+          <article class="solution-item">
+            <span class="solution-item__index">01</span>
+            <div class="solution-item__body">
+              <h3 class="solution-item__title">Kiểm soát ra vào</h3>
+              <p class="solution-item__text">Quản lý cửa, thang máy và phân quyền truy cập theo nhu cầu từng công trình.</p>
+            </div>
+            <a class="solution-item__link" href="#">Chi tiết <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="solution-item">
+            <span class="solution-item__index">02</span>
+            <div class="solution-item__body">
+              <h3 class="solution-item__title">Camera giám sát</h3>
+              <p class="solution-item__text">Hệ thống CCTV ổn định, dễ vận hành, phù hợp dân dụng và doanh nghiệp.</p>
+            </div>
+            <a class="solution-item__link" href="#">Chi tiết <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="solution-item">
+            <span class="solution-item__index">03</span>
+            <div class="solution-item__body">
+              <h3 class="solution-item__title">Nền tảng quản lý</h3>
+              <p class="solution-item__text">Tập trung giám sát, cảnh báo và vận hành trên một giao diện thống nhất.</p>
+            </div>
+            <a class="solution-item__link" href="#">Chi tiết <span aria-hidden="true">→</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <header class="section__header">
+          <span class="section__eyebrow">Sản phẩm</span>
+          <h2 class="section__title">Hai dòng sản phẩm</h2>
+          <p class="section__lead">Cùng nền tảng công nghệ — khác nhau về quy mô và cách vận hành.</p>
+        </header>
+        <div class="product-bands">
+          <article class="product-band product-band--home">
+            <div class="product-band__visual" aria-hidden="true"></div>
+            <div class="product-band__content">
+              <p class="product-band__label">Dân dụng</p>
+              <h3 class="product-band__title">VBX Dân Dụng</h3>
+              <p class="product-band__text">Giám sát và ứng dụng di động cho hộ gia đình, cửa hàng nhỏ — dễ cài đặt, theo dõi mọi lúc mọi nơi.</p>
+              <a class="btn btn--primary" href="#">Xem dòng Dân Dụng</a>
+            </div>
+          </article>
+          <article class="product-band product-band--biz">
+            <div class="product-band__visual" aria-hidden="true"></div>
+            <div class="product-band__content">
+              <p class="product-band__label">Doanh nghiệp</p>
+              <h3 class="product-band__title">VBX Doanh Nghiệp</h3>
+              <p class="product-band__text">Nền tảng quản lý an ninh tập trung — camera, kiểm soát ra vào và vận hành đa địa điểm.</p>
+              <a class="btn btn--primary" href="#">Xem dòng Doanh Nghiệp</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--why">
+      <div class="container why-layout">
+        <div class="why-copy">
+          <span class="section__eyebrow">VBX</span>
+          <h2 class="section__title">Tại sao nên chọn VBX?</h2>
+          <p class="section__lead">VBX Technology cung cấp và tích hợp giải pháp an ninh, công nghệ cho tổ chức và cá nhân.</p>
+          <ul class="why-list">
+            <li><span class="why-list__mark" aria-hidden="true"></span><span>Đồng hành từ tư vấn đến vận hành.</span></li>
+            <li><span class="why-list__mark" aria-hidden="true"></span><span>Linh hoạt theo quy mô dân dụng và doanh nghiệp.</span></li>
+            <li><span class="why-list__mark" aria-hidden="true"></span><span>Ưu tiên giải pháp ổn định, dễ mở rộng.</span></li>
+          </ul>
+          <p class="why-cta"><a class="btn btn--primary" href="#">Về VBX</a></p>
+        </div>
+        <aside class="why-panel" aria-hidden="true">
+          <div class="why-panel__glow"></div>
+          <div class="why-panel__logo-plate">
+            <img class="why-panel__logo" src="vbx-theme/assets/brand/logo-header-dark.png" alt="" width="220" />
+          </div>
+          <p class="why-panel__tagline mono">Capture. Intelligence. Everywhere.</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <a class="site-logo site-logo--dark site-logo--footer site-logo--badge" href="#">
+          <span class="site-logo__badge">
+            <img class="site-logo__img" src="vbx-theme/assets/brand/logo-header-dark.png" alt="VBX" width="132" />
+          </span>
+        </a>
+        <p class="footer-brand-name">CÔNG TY CỔ PHẦN VBX TECHNOLOGY</p>
+        <p>Số 5, Phố Nguyễn Cao, Phường Hai Bà Trưng, Hà Nội, Việt Nam</p>
+      </div>
+      <div class="footer-col">
+        <h3>Liên hệ</h3>
+        <ul>
+          <li>+84 903251199</li>
+          <li>managervbx@vbxtech.vn</li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Điều hướng</h3>
+        <ul>
+          <li><a href="#">Trang chủ</a></li>
+          <li><a href="#">Giải pháp</a></li>
+          <li><a href="#">Liên hệ</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="site-info">&copy; 2026 VBX Technology · Giải pháp an ninh &amp; công nghệ</div>
+  </footer>
+
+  <div class="preview-note">PREVIEW // MOVE CURSOR TO TRACK</div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="vbx-theme/assets/js/hero-camera.js"></script>
+  <script src="vbx-theme/assets/js/main.js"></script>
+</body>
+</html>

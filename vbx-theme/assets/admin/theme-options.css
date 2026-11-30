@@ -1,0 +1,134 @@
+/**
+ * VBX Theme Options — tabs + CRUD rows.
+ */
+
+.vbx-options-wrap .nav-tab-wrapper {
+	margin-bottom: 0;
+}
+
+.vbx-options-panel {
+	display: none;
+	margin-top: 0;
+	padding: 1.25rem 1.5rem 1.5rem;
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-top: none;
+	box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+}
+
+.vbx-options-panel.is-active {
+	display: block;
+}
+
+.vbx-options-panel > .form-table {
+	margin-top: 0;
+}
+
+.vbx-options-panel h2 {
+	margin: 0 0 0.35rem;
+	padding: 0;
+	font-size: 1.15rem;
+}
+
+.vbx-options-panel > .description {
+	margin: 0 0 1.25rem;
+	color: #646970;
+}
+
+.vbx-crud {
+	max-width: 720px;
+}
+
+.vbx-crud__list {
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+	margin: 0 0 12px;
+}
+
+.vbx-crud__row {
+	position: relative;
+	padding: 12px 14px 10px;
+	background: #f6f7f7;
+	border: 1px solid #dcdcde;
+	border-radius: 6px;
+}
+
+.vbx-crud__row-head {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 8px;
+	margin-bottom: 8px;
+}
+
+.vbx-crud__row-title {
+	margin: 0;
+	font-weight: 600;
+	font-size: 13px;
+}
+
+.vbx-crud__row label {
+	display: block;
+	margin: 0 0 4px;
+	font-weight: 600;
+}
+
+.vbx-crud__row .vbx-crud__field + .vbx-crud__field {
+	margin-top: 10px;
+}
+
+.vbx-crud__row textarea,
+.vbx-crud__row input[type="text"] {
+	width: 100%;
+	max-width: 100%;
+}
+
+.vbx-crud__remove {
+	flex-shrink: 0;
+}
+
+.vbx-crud__add {
+	margin-top: 4px !important;
+}
+
+.vbx-product-line {
+	margin: 0 0 1.5rem;
+	padding: 14px 16px 12px;
+	border: 1px solid #dcdcde;
+	border-radius: 6px;
+	background: #fff;
+	max-width: 720px;
+}
+
+.vbx-product-line h3 {
+	margin: 0 0 12px;
+	font-size: 14px;
+}
+
+.vbx-product-line .form-table {
+	margin: 0;
+}
+
+.vbx-product-line .form-table th {
+	width: 140px;
+	padding-left: 0;
+}
+
+.vbx-features .vbx-crud__row {
+	padding: 8px 10px;
+}
+
+.vbx-features .vbx-crud__row-head {
+	margin-bottom: 6px;
+}
+
+@media screen and (max-width: 782px) {
+	.vbx-options-panel {
+		padding: 1rem;
+	}
+
+	.vbx-product-line .form-table th {
+		width: auto;
+	}
+}
