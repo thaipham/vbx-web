@@ -2,3 +2,6 @@
 .cursor/skills/deploy-vbx-cms/ftp.local.env
 *.pyc
 __pycache__/
+
+# Local MCP config (contains credentials)
+.cursor/mcp.json
